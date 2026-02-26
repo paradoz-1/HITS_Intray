@@ -1,0 +1,469 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: HITS - Win32 Release--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x412 /fo"c:\hitvwork\Release/HITS.res" /d "NDEBUG" "E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\HITS.rc"" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPD78E.tmp" with contents
+[
+/nologo /MT /W3 /GX /Zi /O2 /I ".\IPL\include" /I ".\OpenCV\include" /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /Fr"c:\hitvwork\Release/" /Fp"c:\hitvwork\Release/HITS.pch" /Yu"stdafx.h" /Fo"c:\hitvwork\Release/" /Fd"c:\hitvwork\Release/" /FD /c 
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\font.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\mdctogglebutton.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\msflexgrid.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\picture.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\rowcursor.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ALPHA.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ChrtCreate.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DescCreate.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DescDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DlgChrt1.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\AutoProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\CommProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\EasyFind.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\EasyObject.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Insp1.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Insp2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Insp3.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Insp4.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InspMain.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Proc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\RecDataAnalizeProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TeachProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\WriDataAnalizeProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Dio.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\IoInterface.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\IoPStatus.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\mmTimers.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Piofunc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\WorkFileNamChange.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\BaseImage.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\BitmapEx2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Dib.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Dib2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DrawDib.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ExceptLib.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FlatScrollBar.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\HITSView.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ImgScrnView1.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ImgScrnView2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ImgScrnView3.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ImgScrnView4.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InfoBar.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MenuDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Scrn1ChildFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Scrn2ChildFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Scrn3ChildFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Scrn4ChildFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\BitButton.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\BUTTON.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ButtonEx2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\clickbox.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Graphic.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Label.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MyListBox.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MyTracker.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MyTracker2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Splash.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ParaSheet.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ParaWindow.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\LevelChange.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\LevelDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\PassDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Algorithm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\AniDialog.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\BallParaCtrl.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\CaliDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ChildFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\CommonPara.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DataSocket.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DebugDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DemoPopupDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Dib3.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DlgChrt2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DlgCommTest.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\DryRunDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\EasyGauge.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\EditEx.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ErrLogDb.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ErrMsg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ErrorDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\EzInterface.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileWarnDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FrameMonitorDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FtpDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\GridCtrl.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\GridDropTarget.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\HITS.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\HITSDoc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ImgSave8.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrPara.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrParaPage1.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrParaPage2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InPlaceEdit.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InPlaceList.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\labelcontrol.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\LanInterface.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Logger.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MainFrm.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MarkAutoTeachDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MarkPara2.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MarkReferImg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MaskNumDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Matrox.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MenuEdigDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MiniDumper.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Mskelton.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MyComBoBox.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\MyEditEx.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\NetWallTalk.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Ocr.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\OCRInfoDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\OcrReferImg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\OutPitchAdjDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Pixel.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\PreviewDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\PROF.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\RejImgDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ResultValue.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\SdProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Segment.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\SetTh.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\SysDialogBar.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\SysStatus.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TestBar.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\ThreadCtrl.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TimeDefProc.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TimerDlg.cpp"
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TitleTip.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPD78E.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPD78F.tmp" with contents
+[
+/nologo /MT /W3 /GX /Zi /O2 /I ".\IPL\include" /I ".\OpenCV\include" /D "WIN32" /D "NDEBUG" /D "_WINDOWS" /Fr"c:\hitvwork\Release/" /Fp"c:\hitvwork\Release/HITS.pch" /Yc"stdafx.h" /Fo"c:\hitvwork\Release/" /Fd"c:\hitvwork\Release/" /FD /c 
+"E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\StdAfx.cpp"
+]
+Creating command line "cl.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPD78F.tmp" 
+Creating temporary file "C:\Users\ADMINI~1\AppData\Local\Temp\RSPD790.tmp" with contents
+[
+multicam.lib Vfw32.lib winmm.lib EImgMs60.lib cv.lib cxcore.lib EInsMs60.lib EFndMs60.lib Emchms60.lib EOcrMS60.lib EasyMs60.lib ezdll.lib EObjMs60.lib EMsrMS60.lib EMsrMS60.lib MIL.LIB Adsapi32.lib /nologo /subsystem:windows /incremental:yes /pdb:"c:\hitvwork\Release/hitech_151113_336.pdb" /map:"c:\hitvwork\Release/hitech_151113_336.map" /debug /machine:I386 /out:"C:\HitvWork\hitech_151113_336.exe" /libpath:".\IPL\lib\msvc" /libpath:".\OpenCV\lib" 
+c:\hitvwork\Release\font.obj
+c:\hitvwork\Release\mdctogglebutton.obj
+c:\hitvwork\Release\msflexgrid.obj
+c:\hitvwork\Release\picture.obj
+c:\hitvwork\Release\rowcursor.obj
+c:\hitvwork\Release\ALPHA.obj
+c:\hitvwork\Release\ChrtCreate.obj
+c:\hitvwork\Release\DescCreate.obj
+c:\hitvwork\Release\DescDlg.obj
+c:\hitvwork\Release\DlgChrt1.obj
+c:\hitvwork\Release\AutoProc.obj
+c:\hitvwork\Release\CommProc.obj
+c:\hitvwork\Release\EasyFind.obj
+c:\hitvwork\Release\EasyObject.obj
+c:\hitvwork\Release\Insp1.obj
+c:\hitvwork\Release\Insp2.obj
+c:\hitvwork\Release\Insp3.obj
+c:\hitvwork\Release\Insp4.obj
+c:\hitvwork\Release\InspMain.obj
+c:\hitvwork\Release\Proc.obj
+c:\hitvwork\Release\RecDataAnalizeProc.obj
+c:\hitvwork\Release\TeachProc.obj
+c:\hitvwork\Release\WriDataAnalizeProc.obj
+c:\hitvwork\Release\Dio.obj
+c:\hitvwork\Release\IoInterface.obj
+c:\hitvwork\Release\IoPStatus.obj
+c:\hitvwork\Release\mmTimers.obj
+c:\hitvwork\Release\Piofunc.obj
+c:\hitvwork\Release\WorkFileNamChange.obj
+c:\hitvwork\Release\BaseImage.obj
+c:\hitvwork\Release\BitmapEx2.obj
+c:\hitvwork\Release\Dib.obj
+c:\hitvwork\Release\Dib2.obj
+c:\hitvwork\Release\DrawDib.obj
+c:\hitvwork\Release\ExceptLib.obj
+c:\hitvwork\Release\FlatScrollBar.obj
+c:\hitvwork\Release\HITSView.obj
+c:\hitvwork\Release\ImgScrnView1.obj
+c:\hitvwork\Release\ImgScrnView2.obj
+c:\hitvwork\Release\ImgScrnView3.obj
+c:\hitvwork\Release\ImgScrnView4.obj
+c:\hitvwork\Release\InfoBar.obj
+c:\hitvwork\Release\MenuDlg.obj
+c:\hitvwork\Release\Scrn1ChildFrm.obj
+c:\hitvwork\Release\Scrn2ChildFrm.obj
+c:\hitvwork\Release\Scrn3ChildFrm.obj
+c:\hitvwork\Release\Scrn4ChildFrm.obj
+c:\hitvwork\Release\BitButton.obj
+c:\hitvwork\Release\BUTTON.obj
+c:\hitvwork\Release\ButtonEx2.obj
+c:\hitvwork\Release\clickbox.obj
+c:\hitvwork\Release\Graphic.obj
+c:\hitvwork\Release\Label.obj
+c:\hitvwork\Release\MyListBox.obj
+c:\hitvwork\Release\MyTracker.obj
+c:\hitvwork\Release\MyTracker2.obj
+c:\hitvwork\Release\Splash.obj
+c:\hitvwork\Release\FileManagePage.obj
+c:\hitvwork\Release\ParaSheet.obj
+c:\hitvwork\Release\ParaWindow.obj
+c:\hitvwork\Release\LevelChange.obj
+c:\hitvwork\Release\LevelDlg.obj
+c:\hitvwork\Release\PassDlg.obj
+c:\hitvwork\Release\Algorithm.obj
+c:\hitvwork\Release\AniDialog.obj
+c:\hitvwork\Release\BallParaCtrl.obj
+c:\hitvwork\Release\CaliDlg.obj
+c:\hitvwork\Release\ChildFrm.obj
+c:\hitvwork\Release\CommonPara.obj
+c:\hitvwork\Release\DataSocket.obj
+c:\hitvwork\Release\DebugDlg.obj
+c:\hitvwork\Release\DemoPopupDlg.obj
+c:\hitvwork\Release\Dib3.obj
+c:\hitvwork\Release\DlgChrt2.obj
+c:\hitvwork\Release\DlgCommTest.obj
+c:\hitvwork\Release\DryRunDlg.obj
+c:\hitvwork\Release\EasyGauge.obj
+c:\hitvwork\Release\EditEx.obj
+c:\hitvwork\Release\ErrLogDb.obj
+c:\hitvwork\Release\ErrMsg.obj
+c:\hitvwork\Release\ErrorDlg.obj
+c:\hitvwork\Release\EzInterface.obj
+c:\hitvwork\Release\FileWarnDlg.obj
+c:\hitvwork\Release\FrameMonitorDlg.obj
+c:\hitvwork\Release\FtpDlg.obj
+c:\hitvwork\Release\GridCtrl.obj
+c:\hitvwork\Release\GridDropTarget.obj
+c:\hitvwork\Release\HITS.obj
+c:\hitvwork\Release\HITSDoc.obj
+c:\hitvwork\Release\ImgSave8.obj
+c:\hitvwork\Release\InOcrPara.obj
+c:\hitvwork\Release\InOcrParaPage1.obj
+c:\hitvwork\Release\InOcrParaPage2.obj
+c:\hitvwork\Release\InPlaceEdit.obj
+c:\hitvwork\Release\InPlaceList.obj
+c:\hitvwork\Release\labelcontrol.obj
+c:\hitvwork\Release\LanInterface.obj
+c:\hitvwork\Release\Logger.obj
+c:\hitvwork\Release\MainFrm.obj
+c:\hitvwork\Release\MarkAutoTeachDlg.obj
+c:\hitvwork\Release\MarkPara2.obj
+c:\hitvwork\Release\Markproc.obj
+c:\hitvwork\Release\MarkReferImg.obj
+c:\hitvwork\Release\MaskNumDlg.obj
+c:\hitvwork\Release\Matrox.obj
+c:\hitvwork\Release\MenuEdigDlg.obj
+c:\hitvwork\Release\MiniDumper.obj
+c:\hitvwork\Release\Mskelton.obj
+c:\hitvwork\Release\MyComBoBox.obj
+c:\hitvwork\Release\MyEditEx.obj
+c:\hitvwork\Release\NetWallTalk.obj
+c:\hitvwork\Release\Ocr.obj
+c:\hitvwork\Release\OCRInfoDlg.obj
+c:\hitvwork\Release\OcrReferImg.obj
+c:\hitvwork\Release\OutPitchAdjDlg.obj
+c:\hitvwork\Release\Pixel.obj
+c:\hitvwork\Release\PreviewDlg.obj
+c:\hitvwork\Release\PROF.obj
+c:\hitvwork\Release\RejImgDlg.obj
+c:\hitvwork\Release\ResultValue.obj
+c:\hitvwork\Release\SdProc.obj
+c:\hitvwork\Release\Segment.obj
+c:\hitvwork\Release\SetTh.obj
+c:\hitvwork\Release\StdAfx.obj
+c:\hitvwork\Release\SysDialogBar.obj
+c:\hitvwork\Release\SysStatus.obj
+c:\hitvwork\Release\TestBar.obj
+c:\hitvwork\Release\ThreadCtrl.obj
+c:\hitvwork\Release\TimeDefProc.obj
+c:\hitvwork\Release\TimerDlg.obj
+c:\hitvwork\Release\TitleTip.obj
+c:\hitvwork\Release\HITS.res
+]
+Creating command line "link.exe @C:\Users\ADMINI~1\AppData\Local\Temp\RSPD790.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+StdAfx.cpp
+Compiling...
+font.cpp
+mdctogglebutton.cpp
+msflexgrid.cpp
+picture.cpp
+rowcursor.cpp
+ALPHA.cpp
+ChrtCreate.cpp
+DescCreate.cpp
+DescDlg.cpp
+DlgChrt1.cpp
+AutoProc.cpp
+CommProc.cpp
+EasyFind.cpp
+EasyObject.cpp
+Insp1.cpp
+Insp2.cpp
+Insp3.cpp
+Insp4.cpp
+InspMain.cpp
+Proc.cpp
+Generating Code...
+Compiling...
+RecDataAnalizeProc.cpp
+TeachProc.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TeachProc.cpp(998) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+WriDataAnalizeProc.cpp
+Dio.cpp
+IoInterface.cpp
+IoPStatus.cpp
+mmTimers.cpp
+Piofunc.cpp
+WorkFileNamChange.cpp
+BaseImage.cpp
+BitmapEx2.cpp
+Dib.cpp
+Dib2.cpp
+DrawDib.cpp
+ExceptLib.cpp
+FlatScrollBar.cpp
+HITSView.cpp
+ImgScrnView1.cpp
+ImgScrnView2.cpp
+ImgScrnView3.cpp
+Generating Code...
+Compiling...
+ImgScrnView4.cpp
+InfoBar.cpp
+MenuDlg.cpp
+Scrn1ChildFrm.cpp
+Scrn2ChildFrm.cpp
+Scrn3ChildFrm.cpp
+Scrn4ChildFrm.cpp
+BitButton.cpp
+BUTTON.cpp
+ButtonEx2.cpp
+clickbox.cpp
+Graphic.cpp
+Label.cpp
+MyListBox.cpp
+MyTracker.cpp
+MyTracker2.cpp
+Splash.cpp
+FileManagePage.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(901) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(947) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(955) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(963) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(970) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(977) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(984) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\FileManagePage.cpp(1033) : warning C4800: 'double' : forcing value to bool 'true' or 'false' (performance warning)
+ParaSheet.cpp
+ParaWindow.cpp
+Generating Code...
+Compiling...
+LevelChange.cpp
+LevelDlg.cpp
+PassDlg.cpp
+Algorithm.cpp
+AniDialog.cpp
+BallParaCtrl.cpp
+CaliDlg.cpp
+ChildFrm.cpp
+CommonPara.cpp
+DataSocket.cpp
+DebugDlg.cpp
+DemoPopupDlg.cpp
+Dib3.cpp
+DlgChrt2.cpp
+DlgCommTest.cpp
+DryRunDlg.cpp
+EasyGauge.cpp
+EditEx.cpp
+ErrLogDb.cpp
+ErrMsg.cpp
+Generating Code...
+Compiling...
+ErrorDlg.cpp
+EzInterface.cpp
+FileWarnDlg.cpp
+FrameMonitorDlg.cpp
+FtpDlg.cpp
+GridCtrl.cpp
+GridDropTarget.cpp
+HITS.cpp
+HITSDoc.cpp
+ImgSave8.cpp
+InOcrPara.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrPara.cpp(115) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+InOcrParaPage1.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrParaPage1.cpp(131) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\InOcrParaPage1.cpp(136) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+InOcrParaPage2.cpp
+InPlaceEdit.cpp
+InPlaceList.cpp
+labelcontrol.cpp
+LanInterface.cpp
+Logger.cpp
+MainFrm.cpp
+MarkAutoTeachDlg.cpp
+Generating Code...
+Compiling...
+MarkPara2.cpp
+Markproc.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1740) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1601) : warning C4101: 'dwCount' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1597) : warning C4101: 'bRetal' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1638) : warning C4101: 'x1' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1638) : warning C4101: 'x2' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1596) : warning C4101: 'j' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1638) : warning C4101: 'y1' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(1638) : warning C4101: 'y2' : unreferenced local variable
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Markproc.cpp(3015) : warning C4101: 'NBRebx' : unreferenced local variable
+MarkReferImg.cpp
+MaskNumDlg.cpp
+Matrox.cpp
+MenuEdigDlg.cpp
+MiniDumper.cpp
+Mskelton.cpp
+MyComBoBox.cpp
+MyEditEx.cpp
+NetWallTalk.cpp
+Ocr.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Ocr.cpp(573) : warning C4101: 'chErr' : unreferenced local variable
+OCRInfoDlg.cpp
+OcrReferImg.cpp
+OutPitchAdjDlg.cpp
+Pixel.cpp
+PreviewDlg.cpp
+PROF.cpp
+RejImgDlg.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\RejImgDlg.cpp(233) : warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+ResultValue.cpp
+Generating Code...
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\Ocr.cpp(141) : warning C4700: local variable 'OCRFindRect' used without having been initialized
+Compiling...
+SdProc.cpp
+Segment.cpp
+SetTh.cpp
+SysDialogBar.cpp
+SysStatus.cpp
+TestBar.cpp
+E:\work\work_program\End_User\Hitech\Intray_Hitech_151113\TestBar.cpp(488) : warning C4101: 'fname' : unreferenced local variable
+ThreadCtrl.cpp
+TimeDefProc.cpp
+TimerDlg.cpp
+TitleTip.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+hitech_151113_336.exe - 0 error(s), 25 warning(s)
+</pre>
+</body>
+</html>

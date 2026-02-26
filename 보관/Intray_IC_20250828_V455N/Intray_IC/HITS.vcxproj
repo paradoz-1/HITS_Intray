@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <SccProjectName />
+    <SccLocalPath />
+    <Keyword>MFCProj</Keyword>
+    <ProjectGuid>{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}</ProjectGuid>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v110</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v110</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>C:\HitvWork\</OutDir>
+    <IntDir>C:\HitvWork\Debug\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)d</TargetName>
+    <IncludePath>$(VCInstallDir)include;$(VCInstallDir)atlmfc\include;$(WindowsSDK_IncludePath);$(IncludePath)</IncludePath>
+    <SourcePath>$(VCInstallDir)atlmfc\src\mfc;$(VCInstallDir)atlmfc\src\mfcm;$(VCInstallDir)atlmfc\src\atl;$(VCInstallDir)crt\src;$(SourcePath)</SourcePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>c:\hitvwork\</OutDir>
+    <IntDir>c:\hitvwork\Release\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalIncludeDirectories>$(SolutionDir)\ThirdParty\eVision660\include;$(SolutionDir)\ThirdParty\eVision650\multicam\include;$(SolutionDir)\ThirdParty\Mil10X\x86\include;$(SolutionDir)\ThirdParty\Mil10X\x86\include\MilDyn;$(SolutionDir)\ThirdParty\OpenCV_0.971\include;$(SolutionDir)\Library\HVL\Include;$(SolutionDir)\ThirdParty\SentechSDK\Include\GenICam;$(SolutionDir)\ThirdParty\SentechSDK\Include\StApi;$(SolutionDir)\ThirdParty\AjinIOCard\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS;</PreprocessorDefinitions>
+      <AssemblerListingLocation>C:\HitvWork\Debug\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>C:\HitvWork\Debug\HITS.pch</PrecompiledHeaderOutputFile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <ObjectFileName>C:\HitvWork\Debug\</ObjectFileName>
+      <ProgramDataBaseFileName>C:\HitvWork\Debug\</ProgramDataBaseFileName>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DisableSpecificWarnings>4005;4819</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>C:\HitvWork\Debug\HITS.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>C:\HitvWork\Debug\HITS.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>C:\HitvWork\HITSd.exe</OutputFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)\ThirdParty\eVision660\MsVc60;$(SolutionDir)\ThirdParty\eVision650\multicam\lib;$(SolutionDir)\ThirdParty\Mil10X\x86\LIB;$(SolutionDir)\ThirdParty\OpenCV_0.971\lib;$(SolutionDir)\Library\HVL\Lib\vc11\x86;$(SolutionDir)\ThirdParty\SentechSDK\lib\Win32;$(SolutionDir)\ThirdParty\AjinIOCard\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>multicam.lib;Vfw32.lib;winmm.lib;EImgMs60d.lib;cvd.lib;cxcored.lib;EInsMs60d.lib;EFndMs60d.lib;Emchms60d.lib;EOcrMS60d.lib;EasyMs60d.lib;EObjMs60d.lib;EMsrMS60d.lib;ezdll.lib;MIL.LIB;Adsapi32.lib;XUtilud.lib;XUtild.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <Optimization>MaxSpeed</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalIncludeDirectories>$(SolutionDir)\ThirdParty\eVision660\include;$(SolutionDir)\ThirdParty\eVision650\multicam\include;$(SolutionDir)\ThirdParty\Mil10X\x86\include;$(SolutionDir)\ThirdParty\Mil10X\x86\include\MilDyn;$(SolutionDir)\ThirdParty\OpenCV_0.971\include;$(SolutionDir)\Library\HVL\Include;$(SolutionDir)\ThirdParty\SentechSDK\Include\GenICam;$(SolutionDir)\ThirdParty\SentechSDK\Include\StApi;$(SolutionDir)\ThirdParty\AjinIOCard\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions);_CRT_SECURE_NO_WARNINGS;</PreprocessorDefinitions>
+      <AssemblerListingLocation>c:\hitvwork\Release\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>c:\hitvwork\Release\HITS.pch</PrecompiledHeaderOutputFile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>stdafx.h</PrecompiledHeaderFile>
+      <ObjectFileName>c:\hitvwork\Release\</ObjectFileName>
+      <ProgramDataBaseFileName>c:\hitvwork\Release\</ProgramDataBaseFileName>
+      <DisableSpecificWarnings>4005;4819</DisableSpecificWarnings>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>c:\hitvwork\Release\HITS.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>c:\hitvwork\Release\HITS.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>C:\HitvWork\HITS.exe</OutputFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)\ThirdParty\eVision660\MsVc60;$(SolutionDir)\ThirdParty\eVision650\multicam\lib;$(SolutionDir)\ThirdParty\Mil10X\x86\LIB;$(SolutionDir)\ThirdParty\OpenCV_0.971\lib;$(SolutionDir)\Library\HVL\Lib\vc11\x86;$(SolutionDir)\ThirdParty\SentechSDK\lib\win32;$(SolutionDir)\ThirdParty\AjinIOCard\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>multicam.lib;Vfw32.lib;winmm.lib;EImgMs60.lib;cv.lib;cxcore.lib;EInsMs60.lib;EFndMs60.lib;Emchms60.lib;EOcrMS60.lib;EasyMs60.lib;ezdll.lib;EObjMs60.lib;EMsrMS60.lib;MIL.LIB;Adsapi32.lib;XUtilu.lib;XUtil.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="EDGE_BOXSIZE.cpp" />
+    <ClCompile Include="font.cpp" />
+    <ClCompile Include="FTPSetDlg.cpp" />
+    <ClCompile Include="GigeCam.cpp" />
+    <ClCompile Include="HitsLightCtrl.cpp" />
+    <ClCompile Include="LightControlDlg.cpp" />
+    <ClCompile Include="MarkEdgePara.cpp" />
+    <ClCompile Include="MarkOcrCharUnion.cpp" />
+    <ClCompile Include="MarkOcrDataInfo.cpp" />
+    <ClCompile Include="MarkTeachPara.cpp" />
+    <ClCompile Include="mdctogglebutton.cpp" />
+    <ClCompile Include="msflexgrid.cpp" />
+    <ClCompile Include="nComm.cpp" />
+    <ClCompile Include="OcrDataInfo.cpp" />
+    <ClCompile Include="picture.cpp" />
+    <ClCompile Include="rowcursor.cpp" />
+    <ClCompile Include="ALPHA.cpp" />
+    <ClCompile Include="ChrtCreate.cpp" />
+    <ClCompile Include="DescCreate.cpp" />
+    <ClCompile Include="DescDlg.cpp" />
+    <ClCompile Include="DlgChrt1.cpp" />
+    <ClCompile Include="AutoProc.cpp" />
+    <ClCompile Include="CommProc.cpp" />
+    <ClCompile Include="EasyFind.cpp" />
+    <ClCompile Include="EasyObject.cpp" />
+    <ClCompile Include="Insp1.cpp" />
+    <ClCompile Include="Insp2.cpp" />
+    <ClCompile Include="Insp3.cpp" />
+    <ClCompile Include="Insp4.cpp" />
+    <ClCompile Include="InspMain.cpp" />
+    <ClCompile Include="Proc.cpp" />
+    <ClCompile Include="RecDataAnalizeProc.cpp" />
+    <ClCompile Include="TeachProc.cpp" />
+    <ClCompile Include="WriDataAnalizeProc.cpp" />
+    <ClCompile Include="Dio.cpp" />
+    <ClCompile Include="IoInterface.cpp" />
+    <ClCompile Include="IoPStatus.cpp" />
+    <ClCompile Include="mmTimers.cpp" />
+    <ClCompile Include="Piofunc.cpp" />
+    <ClCompile Include="WorkFileNamChange.cpp" />
+    <ClCompile Include="BaseImage.cpp" />
+    <ClCompile Include="BitmapEx2.cpp" />
+    <ClCompile Include="Dib.cpp" />
+    <ClCompile Include="Dib2.cpp" />
+    <ClCompile Include="DrawDib.cpp" />
+    <ClCompile Include="ExceptLib.cpp" />
+    <ClCompile Include="FlatScrollBar.cpp" />
+    <ClCompile Include="HITSView.cpp" />
+    <ClCompile Include="ImgScrnView1.cpp" />
+    <ClCompile Include="ImgScrnView2.cpp" />
+    <ClCompile Include="ImgScrnView3.cpp" />
+    <ClCompile Include="ImgScrnView4.cpp" />
+    <ClCompile Include="InfoBar.cpp" />
+    <ClCompile Include="MenuDlg.cpp" />
+    <ClCompile Include="Scrn1ChildFrm.cpp" />
+    <ClCompile Include="Scrn2ChildFrm.cpp" />
+    <ClCompile Include="Scrn3ChildFrm.cpp" />
+    <ClCompile Include="Scrn4ChildFrm.cpp" />
+    <ClCompile Include="BitButton.cpp" />
+    <ClCompile Include="BUTTON.cpp" />
+    <ClCompile Include="ButtonEx2.cpp" />
+    <ClCompile Include="clickbox.cpp" />
+    <ClCompile Include="Graphic.cpp" />
+    <ClCompile Include="Label.cpp" />
+    <ClCompile Include="MyListBox.cpp" />
+    <ClCompile Include="MyTracker.cpp" />
+    <ClCompile Include="MyTracker2.cpp" />
+    <ClCompile Include="Splash.cpp" />
+    <ClCompile Include="FileManagePage.cpp" />
+    <ClCompile Include="ParaSheet.cpp" />
+    <ClCompile Include="ParaWindow.cpp" />
+    <ClCompile Include="LevelChange.cpp" />
+    <ClCompile Include="LevelDlg.cpp" />
+    <ClCompile Include="PassDlg.cpp" />
+    <ClCompile Include="Algorithm.cpp" />
+    <ClCompile Include="AniDialog.cpp" />
+    <ClCompile Include="BallParaCtrl.cpp" />
+    <ClCompile Include="CaliDlg.cpp" />
+    <ClCompile Include="ChildFrm.cpp" />
+    <ClCompile Include="CommonPara.cpp" />
+    <ClCompile Include="DataSocket.cpp" />
+    <ClCompile Include="DebugDlg.cpp" />
+    <ClCompile Include="DemoPopupDlg.cpp" />
+    <ClCompile Include="Dib3.cpp" />
+    <ClCompile Include="DlgChrt2.cpp" />
+    <ClCompile Include="DlgCommTest.cpp" />
+    <ClCompile Include="DryRunDlg.cpp" />
+    <ClCompile Include="EasyGauge.cpp" />
+    <ClCompile Include="EditEx.cpp" />
+    <ClCompile Include="ErrLogDb.cpp" />
+    <ClCompile Include="ErrMsg.cpp" />
+    <ClCompile Include="ErrorDlg.cpp" />
+    <ClCompile Include="EzInterface.cpp" />
+    <ClCompile Include="FileWarnDlg.cpp" />
+    <ClCompile Include="FrameMonitorDlg.cpp" />
+    <ClCompile Include="FtpDlg.cpp" />
+    <ClCompile Include="GridCtrl.cpp" />
+    <ClCompile Include="GridDropTarget.cpp" />
+    <ClCompile Include="HITS.cpp" />
+    <ClCompile Include="HITSDoc.cpp" />
+    <ClCompile Include="ImgSave8.cpp" />
+    <ClCompile Include="InOcrPara.cpp" />
+    <ClCompile Include="InOcrParaPage1.cpp" />
+    <ClCompile Include="InOcrParaPage2.cpp" />
+    <ClCompile Include="InPlaceEdit.cpp" />
+    <ClCompile Include="InPlaceList.cpp" />
+    <ClCompile Include="labelcontrol.cpp" />
+    <ClCompile Include="LanInterface.cpp" />
+    <ClCompile Include="Logger.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="MarkAutoTeachDlg.cpp" />
+    <ClCompile Include="MarkPara2.cpp" />
+    <ClCompile Include="Markproc.cpp" />
+    <ClCompile Include="MarkReferImg.cpp" />
+    <ClCompile Include="MaskNumDlg.cpp" />
+    <ClCompile Include="Matrox.cpp" />
+    <ClCompile Include="MenuEdigDlg.cpp" />
+    <ClCompile Include="MiniDumper.cpp" />
+    <ClCompile Include="Mskelton.cpp" />
+    <ClCompile Include="MyComBoBox.cpp" />
+    <ClCompile Include="MyEditEx.cpp" />
+    <ClCompile Include="NetWallTalk.cpp" />
+    <ClCompile Include="Ocr.cpp" />
+    <ClCompile Include="OCRInfoDlg.cpp" />
+    <ClCompile Include="OcrReferImg.cpp" />
+    <ClCompile Include="OutPitchAdjDlg.cpp" />
+    <ClCompile Include="Pixel.cpp" />
+    <ClCompile Include="PreviewDlg.cpp" />
+    <ClCompile Include="PROF.cpp" />
+    <ClCompile Include="RejImgDlg.cpp" />
+    <ClCompile Include="ResultValue.cpp" />
+    <ClCompile Include="SdProc.cpp" />
+    <ClCompile Include="Segment.cpp" />
+    <ClCompile Include="SetTh.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">stdafx.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <ClCompile Include="SysDialogBar.cpp" />
+    <ClCompile Include="SysStatus.cpp" />
+    <ClCompile Include="TestBar.cpp" />
+    <ClCompile Include="ThreadCtrl.cpp" />
+    <ClCompile Include="TimeDefProc.cpp" />
+    <ClCompile Include="TimerDlg.cpp" />
+    <ClCompile Include="TitleTip.cpp" />
+    <ClCompile Include="xFrameGrabber.cpp" />
+    <ClCompile Include="xFrameGrabberSentechUSB.cpp" />
+    <ClCompile Include="xFrameGrabberStGigE.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="HITS.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EDGE_BOXSIZE.h" />
+    <ClInclude Include="font.h" />
+    <ClInclude Include="FTPSetDlg.h" />
+    <ClInclude Include="GigeCam.h" />
+    <ClInclude Include="HitsLightCtrl.h" />
+    <ClInclude Include="LightControlDlg.h" />
+    <ClInclude Include="MarkEdgePara.h" />
+    <ClInclude Include="MarkOcrCharUnion.h" />
+    <ClInclude Include="MarkOcrDataInfo.h" />
+    <ClInclude Include="MarkTeachPara.h" />
+    <ClInclude Include="mdctogglebutton.h" />
+    <ClInclude Include="msflexgrid.h" />
+    <ClInclude Include="nComm.h" />
+    <ClInclude Include="OcrDataInfo.h" />
+    <ClInclude Include="picture.h" />
+    <ClInclude Include="rowcursor.h" />
+    <ClInclude Include="spinbutton.h" />
+    <ClInclude Include="ALPHA.h" />
+    <ClInclude Include="ChrtCreate.h" />
+    <ClInclude Include="DescCreate.h" />
+    <ClInclude Include="DescDlg.h" />
+    <ClInclude Include="DescDlg1.h" />
+    <ClInclude Include="DescDlg2.h" />
+    <ClInclude Include="DlgChrt1.h" />
+    <ClInclude Include="AutoProc.h" />
+    <ClInclude Include="CommProc.h" />
+    <ClInclude Include="EasyFind.h" />
+    <ClInclude Include="EasyObject.h" />
+    <ClInclude Include="Insp1.h" />
+    <ClInclude Include="Insp2.h" />
+    <ClInclude Include="Insp3.h" />
+    <ClInclude Include="Insp4.h" />
+    <ClInclude Include="Proc.h" />
+    <ClInclude Include="PrsProc.h" />
+    <ClInclude Include="RecDataAnalizeProc.h" />
+    <ClInclude Include="TeachProc.h" />
+    <ClInclude Include="WriDataAnalizeProc.h" />
+    <ClInclude Include="Dio.h" />
+    <ClInclude Include="InspMain.h" />
+    <ClInclude Include="Iodef.h" />
+    <ClInclude Include="IoInterface.h" />
+    <ClInclude Include="IoPStatus.h" />
+    <ClInclude Include="mmTimers.h" />
+    <ClInclude Include="Piofunc.h" />
+    <ClInclude Include="WorkFileNamChange.h" />
+    <ClInclude Include="BaseImage.h" />
+    <ClInclude Include="BitmapEx2.h" />
+    <ClInclude Include="Dib.h" />
+    <ClInclude Include="Dib2.h" />
+    <ClInclude Include="DrawDib.h" />
+    <ClInclude Include="ExceptLib.h" />
+    <ClInclude Include="FlatScrollBar.h" />
+    <ClInclude Include="HITSView.h" />
+    <ClInclude Include="ImgScrnView1.h" />
+    <ClInclude Include="ImgScrnView2.h" />
+    <ClInclude Include="ImgScrnView3.h" />
+    <ClInclude Include="ImgScrnView4.h" />
+    <ClInclude Include="InfoBar.h" />
+    <ClInclude Include="MenuDlg.h" />
+    <ClInclude Include="Scrn1ChildFrm.h" />
+    <ClInclude Include="Scrn2ChildFrm.h" />
+    <ClInclude Include="Scrn3ChildFrm.h" />
+    <ClInclude Include="Scrn4ChildFrm.h" />
+    <ClInclude Include="BitButton.h" />
+    <ClInclude Include="BUTTON.h" />
+    <ClInclude Include="ButtonEx2.h" />
+    <ClInclude Include="clickbox.h" />
+    <ClInclude Include="Label.h" />
+    <ClInclude Include="MyListBox.h" />
+    <ClInclude Include="MyTracker.h" />
+    <ClInclude Include="MyTracker2.h" />
+    <ClInclude Include="Splash.h" />
+    <ClInclude Include="BallParaCtrl.h" />
+    <ClInclude Include="FileManagePage.h" />
+    <ClInclude Include="ParaSheet.h" />
+    <ClInclude Include="ParaWindow.h" />
+    <ClInclude Include="LevelChange.h" />
+    <ClInclude Include="LevelDlg.h" />
+    <ClInclude Include="PassDlg.h" />
+    <ClInclude Include="Algorithm.h" />
+    <ClInclude Include="AniDialog.h" />
+    <ClInclude Include="CaliDlg.h" />
+    <ClInclude Include="ChildFrm.h" />
+    <ClInclude Include="Commondef.h" />
+    <ClInclude Include="CommonPara.h" />
+    <ClInclude Include="Config.h" />
+    <ClInclude Include="DataSocket.h" />
+    <ClInclude Include="DebugDlg.h" />
+    <ClInclude Include="DemoPopupDlg.h" />
+    <ClInclude Include="Dib3.h" />
+    <ClInclude Include="DlgChrt2.h" />
+    <ClInclude Include="DryRunDlg.h" />
+    <ClInclude Include="EasyGauge.h" />
+    <ClInclude Include="C:\Program Files\Euresys\eVision\Include\EBGA.h" />
+    <ClInclude Include="EditEx.h" />
+    <ClInclude Include="ErrLogDb.h" />
+    <ClInclude Include="ErrMsg.h" />
+    <ClInclude Include="ErrMsgDef.h" />
+    <ClInclude Include="ErrorDlg.h" />
+    <ClInclude Include="EzInterface.h" />
+    <ClInclude Include="FileWarnDlg.h" />
+    <ClInclude Include="FrameMonitorDlg.h" />
+    <ClInclude Include="FtpDlg.h" />
+    <ClInclude Include="Gendif.h" />
+    <ClInclude Include="Graphic.h" />
+    <ClInclude Include="GridCtrl.h" />
+    <ClInclude Include="GridDropTarget.h" />
+    <ClInclude Include="HITS.h" />
+    <ClInclude Include="HITSDoc.h" />
+    <ClInclude Include="ImgSave8.h" />
+    <ClInclude Include="InOcrPara.h" />
+    <ClInclude Include="InOcrParaPage1.h" />
+    <ClInclude Include="InOcrParaPage2.h" />
+    <ClInclude Include="InPlaceEdit.h" />
+    <ClInclude Include="InPlaceList.h" />
+    <ClInclude Include="labelcontrol.h" />
+    <ClInclude Include="LanInterface.h" />
+    <ClInclude Include="Logger.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="MarkAutoTeachDlg.h" />
+    <ClInclude Include="MarkPara2.h" />
+    <ClInclude Include="Markproc.h" />
+    <ClInclude Include="MarkReferImg.h" />
+    <ClInclude Include="MaskNumDlg.h" />
+    <ClInclude Include="Matrox.h" />
+    <ClInclude Include="MenuEdigDlg.h" />
+    <ClInclude Include="MiniDumper.h" />
+    <ClInclude Include="Mskelton.h" />
+    <ClInclude Include="MyComBoBox.h" />
+    <ClInclude Include="MyEditEx.h" />
+    <ClInclude Include="myVECTOR.h" />
+    <ClInclude Include="NetWallTalk.h" />
+    <ClInclude Include="Ocr.h" />
+    <ClInclude Include="OCRInfoDlg.h" />
+    <ClInclude Include="OcrReferImg.h" />
+    <ClInclude Include="OutPitchAdjDlg.h" />
+    <ClInclude Include="Pixel.h" />
+    <ClInclude Include="PreviewDlg.h" />
+    <ClInclude Include="RejImgDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="ResultValue.h" />
+    <ClInclude Include="Scrn5ChildFrm.h" />
+    <ClInclude Include="SdProc.h" />
+    <ClInclude Include="Segment.h" />
+    <ClInclude Include="SetTh.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="SysDialogBar.h" />
+    <ClInclude Include="SysStatus.h" />
+    <ClInclude Include="TestBar.h" />
+    <ClInclude Include="ThreadCtrl.h" />
+    <ClInclude Include="TimeDefProc.h" />
+    <ClInclude Include="TimerDlg.h" />
+    <ClInclude Include="TitleTip.h" />
+    <ClInclude Include="xFrameGrabber.h" />
+    <ClInclude Include="xFrameGrabberSentechUSB.h" />
+    <ClInclude Include="xFrameGrabberStGigE.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="MenuRes\AutoRunD.bmp" />
+    <Image Include="MenuRes\AutoRunDF.bmp" />
+    <Image Include="MenuRes\AutoRunU.bmp" />
+    <Image Include="MenuRes\AutoRunUF.bmp" />
+    <Image Include="res\bitmap1.bmp" />
+    <Image Include="res\bitmap2.bmp" />
+    <Image Include="res\bkdlg.bmp" />
+    <Image Include="res\bmp00001.bmp" />
+    <Image Include="res\bmp00002.bmp" />
+    <Image Include="res\bmp00003.bmp" />
+    <Image Include="res\bmp00019.bmp" />
+    <Image Include="res\bmp00020.bmp" />
+    <Image Include="res\bmp00022.bmp" />
+    <Image Include="res\dir_pin2.bmp" />
+    <Image Include="res\good.bmp" />
+    <Image Include="res\HanChangeLevel.bmp" />
+    <Image Include="res\HanPasswordSave.bmp" />
+    <Image Include="res\hitlogo.bmp" />
+    <Image Include="res\HITS.ico" />
+    <Image Include="res\HITSDoc.ico" />
+    <Image Include="res\icon1.ico" />
+    <Image Include="res\LOGIN.bmp" />
+    <Image Include="res\m_Account.bmp" />
+    <Image Include="res\m_Account_Down.bmp" />
+    <Image Include="res\m_Account_Gray.bmp" />
+    <Image Include="res\m_Account_Up.bmp" />
+    <Image Include="res\m_AutoRun.bmp" />
+    <Image Include="res\m_AutoRun_Down.bmp" />
+    <Image Include="res\m_AutoRun_Gray.bmp" />
+    <Image Include="res\m_AutoRun_Up.bmp" />
+    <Image Include="res\m_BaTang.bmp" />
+    <Image Include="res\m_DIO.bmp" />
+    <Image Include="res\m_Dio_Down.bmp" />
+    <Image Include="res\m_Dio_Gray.bmp" />
+    <Image Include="res\m_Dio_Up.bmp" />
+    <Image Include="res\m_DryRun.bmp" />
+    <Image Include="res\m_DryRun_Down.bmp" />
+    <Image Include="res\m_DryRun_Gray.bmp" />
+    <Image Include="res\m_DryRun_Up.bmp" />
+    <Image Include="res\m_Exit.bmp" />
+    <Image Include="res\m_Exit_Down.bmp" />
+    <Image Include="res\m_Exit_Gray.bmp" />
+    <Image Include="res\m_Exit_Up.bmp" />
+    <Image Include="res\m_FileManager_Down.bmp" />
+    <Image Include="res\m_FileManager_Gray.bmp" />
+    <Image Include="res\m_FileManager_Up.bmp" />
+    <Image Include="res\m_FinalAutoRun_Down.bmp" />
+    <Image Include="res\m_FinalAutoRun_Gray.bmp" />
+    <Image Include="res\m_FinalAutoRun_Up.bmp" />
+    <Image Include="res\m_Option.bmp" />
+    <Image Include="res\m_Option_Down.bmp" />
+    <Image Include="res\m_Option_Gray.bmp" />
+    <Image Include="res\m_Option_Up.bmp" />
+    <Image Include="res\m_Parameter.bmp" />
+    <Image Include="res\m_Parameter_Down.bmp" />
+    <Image Include="res\m_Parameter_Gray.bmp" />
+    <Image Include="res\m_Parameter_Up.bmp" />
+    <Image Include="res\m_PreAutoRun_Down.bmp" />
+    <Image Include="res\m_PreAutoRun_Gray.bmp" />
+    <Image Include="res\m_PreAutoRun_Up.bmp" />
+    <Image Include="res\m_Stop.bmp" />
+    <Image Include="res\m_Stop_Down.bmp" />
+    <Image Include="res\m_Stop_Gray.bmp" />
+    <Image Include="res\m_Stop_Up.bmp" />
+    <Image Include="res\menufocu.bmp" />
+    <Image Include="res\ok.bmp" />
+    <Image Include="MenuRes\OpenD.bmp" />
+    <Image Include="MenuRes\OpenDF.bmp" />
+    <Image Include="MenuRes\OpenU.bmp" />
+    <Image Include="MenuRes\OpenUF.bmp" />
+    <Image Include="res\Splash2.bmp" />
+    <Image Include="res\Splsh16.bmp" />
+    <Image Include="res\system2.bmp" />
+    <Image Include="res\zoom.bmp" />
+    <Image Include="res\zoomfit1.bmp" />
+    <Image Include="res\zoomfit2.bmp" />
+    <Image Include="res\zoomin1.bmp" />
+    <Image Include="res\zoomind1.bmp" />
+    <Image Include="res\zoomout1.bmp" />
+    <Image Include="res\zoomoutd.bmp" />
+    <Image Include="res\zoomoutf.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="res\cursor1.cur" />
+    <CustomBuild Include="res\cursor2.cur" />
+    <CustomBuild Include="res\cursor3.cur" />
+    <CustomBuild Include="res\HITS.rc2" />
+    <CustomBuild Include="res\move4way.cur" />
+    <CustomBuild Include="res\nodrop.cur" />
+    <CustomBuild Include="res\sarrows.cur" />
+    <CustomBuild Include="res\splitv.cur" />
+    <CustomBuild Include="res\trck4way.cur" />
+    <CustomBuild Include="res\trcknesw.cur" />
+    <CustomBuild Include="res\trckns.cur" />
+    <CustomBuild Include="res\trcknwse.cur" />
+    <CustomBuild Include="res\trckwe.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Readme_150522.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="HITS.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

@@ -1,0 +1,71 @@
+
+////////////////////////////////////
+::dihans_150522::
+원본 : Hynix_CQ_Intray_140610
+
+
+OS : Win7 eng sp1 32bit
+Multicam : 6.7.3
+eVision : 6.6
+MIL : 9.2.2
+
+우시 출장시 할 것
+eVision 6.6 , alpha2 보드 기준으로 작업할 것. 
+matrox는 현장에 있는것 기준으로 컴파일시 할 것.
+보드 : alpha2 , harmony , meteor2가 있을 것임.
+
+////////////////////////////////////
+
+기본 티칭 : 
+Pre : 좌-상
+Final : 우-상
+
+/////////////////////////////////////
+*수정중 체크 사항
+-현장에서 FTP 사용 여부 확인해야함.
+
+
+/////////////////////////////////////////////////////////////////
+dihans_150609
+hisem 프로그램에서 이 부분 찾아 똑같이 수정 할 것...
+hitech는 서버 없음.
+			m_OpenNowSelFile = true;
+			m_OpenUserWantFile = false;
+			m_OpenServerFile = false;
+
+
+
+
+
+
+//dihans_150603 , Log - Dump 추가
+로그는 생성만 하였고 비어있음.
+
+
+
+//dihans_150522
+하나의 프로그램을 쓰기위해 define된 보드를 Wconfig로 수정함.
+	CString strGrabber;
+	Section = "GRABBER";
+	strGrabber = GetProfileString(Section,"BOARD_NAME","");
+	if( strGrabber == "ALPHA2" )
+		Wconfig.nGrabber = GRABBER_ALPHA2;
+	else if( strGrabber == "HARMONY" )
+		Wconfig.nGrabber = GRABBER_HARMONY;
+	else if( strGrabber == "METEOR2" )
+		Wconfig.nGrabber = GRABBER_METEOR2;
+	else if( strGrabber == "SOLIOS" )
+		Wconfig.nGrabber = GRABBER_SOLIOS;
+	else
+		Wconfig.nGrabber = GRABBER_NONE;
+
+
+
+//dihans_140214 , 이미지 저장 선택 사항 추가.
+Section = "IMAGE_SAVE";
+Wconfig.strImageSaveUse = GetProfileString(Section,"IMAGE_SAVE_USE","YES");
+Wconfig.strImageSavePath = GetProfileString(Section,"IMAGE_SAVE_PATH","D:\\REJIMAGE\\");
+
+
+
+

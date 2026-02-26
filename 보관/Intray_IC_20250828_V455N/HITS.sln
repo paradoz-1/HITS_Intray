@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "HITS", "Intray_IC\HITS.vcxproj", "{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|Win32 = Debug|Win32
+		Debug|x64 = Debug|x64
+		Release|ARM = Release|ARM
+		Release|Win32 = Release|Win32
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Debug|ARM.ActiveCfg = Debug|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Debug|Win32.ActiveCfg = Debug|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Debug|Win32.Build.0 = Debug|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Debug|x64.ActiveCfg = Debug|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Release|ARM.ActiveCfg = Release|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Release|Win32.ActiveCfg = Release|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Release|Win32.Build.0 = Release|Win32
+		{8AEC3D02-31EC-44AD-A532-DEC5CCAA9E3D}.Release|x64.ActiveCfg = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

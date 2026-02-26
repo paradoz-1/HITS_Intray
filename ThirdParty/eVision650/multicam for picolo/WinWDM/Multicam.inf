@@ -1,0 +1,134 @@
+; --------------------------------------------------------
+; File Name         : Multicam.inf 
+; Description       : Multicam for Picolo Drivers.
+;                    
+; Operating Systems : Windows XP, Windows 2000, Windows 98se or later
+; 
+; Multicam for Picolo Release     : 3.6.1.0
+; EureCard CD-ROM Release		  : 2003/1
+; Date                            : Dec 2002
+; File version                    : 3.6.1.0
+; (c) Copyright 1997-2003 Euresys 
+; --------------------------------------------------------
+
+; --------------------------------------------------------
+; Common
+; --------------------------------------------------------
+[Version]
+Signature=$Chicago$
+Class=EureCard
+ClassGUID={747d80f0-39ca-11d3-b275-00a0c91ca1c6}
+Provider=%EURESYS%
+DriverVer=12/18/2002,3.6.1.0
+
+[ClassInstall]
+AddReg=Eurecard_Class_AddReg
+
+[ClassInstall32]
+AddReg=Eurecard_Class_AddReg
+
+[Eurecard_Class_AddReg]
+HKR,,,,"EureCard"
+HKR,,Icon,,"-5"
+HKR,,InstallVersion,,"3.6.1.0"
+
+[Manufacturer]
+%EURESYS%=Euresys
+
+[Euresys]
+%ANYPICOLO%=Multicam.Install,PCI\VEN_109E&DEV_0350
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01011805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01021805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01031805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01041805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01051805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01061805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01071805
+%TETRA%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_01081805
+%PP3I%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_00000000
+%PP3E%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_00040000
+%PP2%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_00020000
+%PICOLO%=Multicam.Install,PCI\VEN_109E&DEV_036E&SUBSYS_00010000
+%PPX%=Multicam.Install,PCI\VEN_109E&DEV_036E
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01011805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01021805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01031805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01041805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01051805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01061805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01071805
+%TETRAAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_01081805
+%PP3IAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_00000000
+%PP3EAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_00040000
+%PP2AUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_00020000
+%PAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878&SUBSYS_00010000
+%PPXAUDIO%=Multicam.Install,PCI\VEN_109E&DEV_0878
+
+[DestinationDirs]
+DefaultDestDir=10,System32\Drivers
+Driver_Files=10,System32\Drivers
+Driver_Files.NTx86=10,System32\Drivers
+
+[SourceDisksNames]
+1="%DISKNAME%","",1
+
+[SourceDisksFiles]
+multicam.sys=1
+
+[SourceDisksFiles.x86]
+multicam.sys=1
+
+[Strings]
+EURESYS="Euresys"
+ANYPICOLO="Picolo"
+TETRA="Picolo Tetra"
+PP3I="Picolo Pro 3I"
+PP3E="Picolo Pro 3E"
+PP2="Picolo Pro 2"
+PICOLO="Picolo"
+PPX="Unknown Eurecard"
+TETRAAUDIO="EureCard Component"
+PP2AUDIO="EureCard Component"
+PP3IAUDIO="EureCard Component"
+PP3EAUDIO="EureCard Component"
+PAUDIO="EureCard Component"
+PPXAUDIO="EureCard Component"
+DISKNAME="EureCard Driver Disk or CD-ROM"
+
+; --------------------------------------------------------
+; Windows 98se or later
+; --------------------------------------------------------
+[Multicam.Install]
+CopyFiles=Driver_Files   
+AddReg=Multicam.AddReg
+
+[Driver_Files]
+multicam.sys
+
+[Multicam.AddReg]
+HKR,,DevLoader,,*ntkern
+HKR,,NTMPDriver,,multicam.sys
+HKR,,InstallVersion,,"3.6.1.0"
+
+; --------------------------------------------------------
+; Windows 2000
+; --------------------------------------------------------
+[Multicam.Install.NTx86]
+CopyFiles=Driver_Files.NTx86
+AddReg=Multicam.AddReg.NTx86
+
+[Driver_Files.NTx86]
+multicam.sys,,,2
+
+[Multicam.Install.NTx86.Services]
+AddService = Multicam, 0x00000002, Multicam.Service
+
+[Multicam.Service]
+DisplayName   = "MultiCam for Picolo"
+ServiceType   = 1
+StartType     = 1
+ErrorControl  = 1
+ServiceBinary = %10%\System32\Drivers\multicam.sys
+
+[Multicam.AddReg.NTx86]
+HKR,,InstallVersion,,"3.6.1.0"

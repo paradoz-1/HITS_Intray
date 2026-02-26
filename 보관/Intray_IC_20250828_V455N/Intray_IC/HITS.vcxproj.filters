@@ -1,0 +1,1272 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{d60f7bd0-890c-4baf-a392-817ce6c278e2}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\ACTIVEX_CPP">
+      <UniqueIdentifier>{6d5a9f7e-2cb9-4894-a425-5677d4069c1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\BOARD_CPP">
+      <UniqueIdentifier>{428b2d57-a62e-4d79-83b0-db08e07058c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CHART_CPP">
+      <UniqueIdentifier>{d7f42c1b-0f44-4429-9c71-3d5a2ee906ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\INSPPROC_CPP">
+      <UniqueIdentifier>{83791eb1-3f96-4949-939b-3dfd96a1d276}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\IOINFACE_CPP">
+      <UniqueIdentifier>{3e34ca14-26c3-4b9e-a5b9-bf098d7f5630}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SCREEN_CPP">
+      <UniqueIdentifier>{95d28e17-1499-4c5f-8330-7e1916211ac8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\SUBCLASS_CPP">
+      <UniqueIdentifier>{981b1626-cf45-467e-88ca-f552c52c0e23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PARAMETER_CPP">
+      <UniqueIdentifier>{92ebb0eb-3619-4e4d-844f-2faf50f7d289}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ACCESS_CPP">
+      <UniqueIdentifier>{0da2956e-1945-4562-9371-c6dfec799e16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{19fee515-b2b1-4f4f-9eef-bd8e17c67026}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Header Files\ACTIVEX_H">
+      <UniqueIdentifier>{dd2dc206-c6f3-4f20-9e38-f0f6dcd0f693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\BOARD_H">
+      <UniqueIdentifier>{ce14d9e8-fa69-403b-8fc7-2a2b8dbaa19d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\CHART_H">
+      <UniqueIdentifier>{58e5c35b-6153-4841-be57-1f88156bdfcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\INSPPROC_H">
+      <UniqueIdentifier>{63fc9755-cdc0-4b69-8fa2-9aed610124eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\IOINFACE_H">
+      <UniqueIdentifier>{5f895bba-a557-4e00-909b-0b69d96c6cf1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SCREEN_H">
+      <UniqueIdentifier>{e8292cc4-0ed0-4135-8d0b-8398af6b788c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\SUBCLASS_H">
+      <UniqueIdentifier>{44d6b7ce-e881-4db0-9536-eb9c1557cf87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\PARAMETER_H">
+      <UniqueIdentifier>{3a49009a-d06f-4aac-838a-65b3f9f95b93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ACCESS_H No. 1">
+      <UniqueIdentifier>{3ae667f5-f4e5-418d-91f5-b55e2bc1f0fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{2b50216a-e3af-4e99-b653-0144a91463eb}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="font.cpp">
+      <Filter>Source Files\ACTIVEX_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="mdctogglebutton.cpp">
+      <Filter>Source Files\ACTIVEX_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="msflexgrid.cpp">
+      <Filter>Source Files\ACTIVEX_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="picture.cpp">
+      <Filter>Source Files\ACTIVEX_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="rowcursor.cpp">
+      <Filter>Source Files\ACTIVEX_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ALPHA.cpp">
+      <Filter>Source Files\BOARD_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ChrtCreate.cpp">
+      <Filter>Source Files\CHART_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="DescCreate.cpp">
+      <Filter>Source Files\CHART_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="DescDlg.cpp">
+      <Filter>Source Files\CHART_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgChrt1.cpp">
+      <Filter>Source Files\CHART_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoProc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="CommProc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="EasyFind.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="EasyObject.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Insp1.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Insp2.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Insp3.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Insp4.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="InspMain.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Proc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="RecDataAnalizeProc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="TeachProc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="WriDataAnalizeProc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Dio.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="IoInterface.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="IoPStatus.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="mmTimers.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Piofunc.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="WorkFileNamChange.cpp">
+      <Filter>Source Files\IOINFACE_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="BaseImage.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="BitmapEx2.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Dib.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Dib2.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="DrawDib.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ExceptLib.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="FlatScrollBar.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="HITSView.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgScrnView1.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgScrnView2.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgScrnView3.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgScrnView4.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="InfoBar.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuDlg.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Scrn1ChildFrm.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Scrn2ChildFrm.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Scrn3ChildFrm.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Scrn4ChildFrm.cpp">
+      <Filter>Source Files\SCREEN_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="BitButton.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="BUTTON.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ButtonEx2.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="clickbox.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphic.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Label.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="MyListBox.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="MyTracker.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="MyTracker2.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Splash.cpp">
+      <Filter>Source Files\SUBCLASS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="FileManagePage.cpp">
+      <Filter>Source Files\PARAMETER_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ParaSheet.cpp">
+      <Filter>Source Files\PARAMETER_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="ParaWindow.cpp">
+      <Filter>Source Files\PARAMETER_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelChange.cpp">
+      <Filter>Source Files\ACCESS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelDlg.cpp">
+      <Filter>Source Files\ACCESS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="PassDlg.cpp">
+      <Filter>Source Files\ACCESS_CPP</Filter>
+    </ClCompile>
+    <ClCompile Include="Algorithm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AniDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BallParaCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CaliDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ChildFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CommonPara.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DataSocket.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DemoPopupDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dib3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgChrt2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DlgCommTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DryRunDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EasyGauge.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EditEx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrLogDb.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrMsg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ErrorDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EzInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FileWarnDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameMonitorDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FtpDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GridCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GridDropTarget.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HITS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HITSDoc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ImgSave8.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InOcrPara.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InOcrParaPage1.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InOcrParaPage2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InPlaceEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InPlaceList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="labelcontrol.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LanInterface.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainFrm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkAutoTeachDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkPara2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkReferImg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MaskNumDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Matrox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MenuEdigDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MiniDumper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Mskelton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyComBoBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyEditEx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NetWallTalk.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Ocr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OCRInfoDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OcrReferImg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OutPitchAdjDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Pixel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PreviewDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PROF.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RejImgDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ResultValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SdProc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Segment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SetTh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SysDialogBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SysStatus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TestBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ThreadCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeDefProc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TimerDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleTip.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GigeCam.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="xFrameGrabber.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="xFrameGrabberStGigE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="xFrameGrabberSentechUSB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkEdgePara.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkTeachPara.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OcrDataInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkOcrDataInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EDGE_BOXSIZE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LightControlDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HitsLightCtrl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="nComm.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FTPSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MarkOcrCharUnion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Markproc.cpp">
+      <Filter>Source Files\INSPPROC_CPP</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="HITS.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="font.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="mdctogglebutton.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="msflexgrid.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="picture.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="rowcursor.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="spinbutton.h">
+      <Filter>Header Files\ACTIVEX_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ALPHA.h">
+      <Filter>Header Files\BOARD_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ChrtCreate.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DescCreate.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DescDlg.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DescDlg1.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DescDlg2.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgChrt1.h">
+      <Filter>Header Files\CHART_H</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="CommProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="EasyFind.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="EasyObject.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Insp1.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Insp2.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Insp3.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Insp4.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Proc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="PrsProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="RecDataAnalizeProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="TeachProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="WriDataAnalizeProc.h">
+      <Filter>Header Files\INSPPROC_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Dio.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="InspMain.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Iodef.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="IoInterface.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="IoPStatus.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="mmTimers.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Piofunc.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="WorkFileNamChange.h">
+      <Filter>Header Files\IOINFACE_H</Filter>
+    </ClInclude>
+    <ClInclude Include="BaseImage.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="BitmapEx2.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Dib.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Dib2.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="DrawDib.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ExceptLib.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="FlatScrollBar.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="HITSView.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgScrnView1.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgScrnView2.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgScrnView3.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgScrnView4.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="InfoBar.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuDlg.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Scrn1ChildFrm.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Scrn2ChildFrm.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Scrn3ChildFrm.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Scrn4ChildFrm.h">
+      <Filter>Header Files\SCREEN_H</Filter>
+    </ClInclude>
+    <ClInclude Include="BitButton.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="BUTTON.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ButtonEx2.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="clickbox.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Label.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="MyListBox.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="MyTracker.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="MyTracker2.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="Splash.h">
+      <Filter>Header Files\SUBCLASS_H</Filter>
+    </ClInclude>
+    <ClInclude Include="BallParaCtrl.h">
+      <Filter>Header Files\PARAMETER_H</Filter>
+    </ClInclude>
+    <ClInclude Include="FileManagePage.h">
+      <Filter>Header Files\PARAMETER_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ParaSheet.h">
+      <Filter>Header Files\PARAMETER_H</Filter>
+    </ClInclude>
+    <ClInclude Include="ParaWindow.h">
+      <Filter>Header Files\PARAMETER_H</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelChange.h">
+      <Filter>Header Files\ACCESS_H No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelDlg.h">
+      <Filter>Header Files\ACCESS_H No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="PassDlg.h">
+      <Filter>Header Files\ACCESS_H No. 1</Filter>
+    </ClInclude>
+    <ClInclude Include="Algorithm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="AniDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CaliDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ChildFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Commondef.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CommonPara.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DataSocket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DemoPopupDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Dib3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DlgChrt2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DryRunDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EasyGauge.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Program Files\Euresys\eVision\Include\EBGA.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EditEx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrLogDb.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrMsg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrMsgDef.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ErrorDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EzInterface.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FileWarnDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameMonitorDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FtpDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Gendif.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Graphic.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GridCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GridDropTarget.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HITS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HITSDoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ImgSave8.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InOcrPara.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InOcrParaPage1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InOcrParaPage2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InPlaceEdit.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InPlaceList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="labelcontrol.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LanInterface.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkAutoTeachDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkPara2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Markproc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkReferImg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MaskNumDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MenuEdigDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniDumper.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Mskelton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyComBoBox.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyEditEx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="myVECTOR.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NetWallTalk.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Ocr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OCRInfoDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OcrReferImg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OutPitchAdjDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Pixel.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PreviewDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RejImgDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ResultValue.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Scrn5ChildFrm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SdProc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Segment.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SetTh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SysDialogBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SysStatus.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TestBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ThreadCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeDefProc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TimerDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleTip.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GigeCam.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="xFrameGrabber.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="xFrameGrabberStGigE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="xFrameGrabberSentechUSB.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkEdgePara.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkTeachPara.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OcrDataInfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkOcrDataInfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EDGE_BOXSIZE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="LightControlDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HitsLightCtrl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="nComm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FTPSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MarkOcrCharUnion.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="MenuRes\AutoRunD.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\AutoRunDF.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\AutoRunU.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\AutoRunUF.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bitmap1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bitmap2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bkdlg.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00001.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00002.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00003.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00019.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00020.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\bmp00022.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\dir_pin2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\good.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HanChangeLevel.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HanPasswordSave.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\hitlogo.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HITS.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\HITSDoc.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\icon1.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\LOGIN.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Account.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Account_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Account_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Account_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_AutoRun.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_AutoRun_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_AutoRun_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_AutoRun_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_BaTang.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_DIO.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Dio_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Dio_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Dio_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_DryRun.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_DryRun_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_DryRun_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_DryRun_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Exit.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Exit_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Exit_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Exit_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FileManager_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FileManager_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FileManager_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FinalAutoRun_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FinalAutoRun_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_FinalAutoRun_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Option.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Option_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Option_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Option_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Parameter.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Parameter_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Parameter_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Parameter_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_PreAutoRun_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_PreAutoRun_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_PreAutoRun_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Stop.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Stop_Down.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Stop_Gray.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\m_Stop_Up.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\menufocu.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\ok.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\OpenD.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\OpenDF.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\OpenU.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="MenuRes\OpenUF.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Splash2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\Splsh16.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\system2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoom.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomfit1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomfit2.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomin1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomind1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomout1.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomoutd.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\zoomoutf.bmp">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Readme_150522.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="res\cursor1.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\cursor2.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\cursor3.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\HITS.rc2">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\move4way.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\nodrop.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\sarrows.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\splitv.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\trck4way.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\trcknesw.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\trckns.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\trcknwse.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+    <CustomBuild Include="res\trckwe.cur">
+      <Filter>Resource Files</Filter>
+    </CustomBuild>
+  </ItemGroup>
+</Project>

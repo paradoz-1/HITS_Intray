@@ -1,0 +1,448 @@
+Mar 16 15:37:27  [hits-semi:576] SentinelLM: VLSeventHandler entered.
+Mar 16 15:37:27  [hits-semi:576] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9958, VLSoutKeyStruct 1391C0 )
+Mar 16 15:37:27  [hits-semi:576] SentinelLM: VLSeventHandler entered.
+Mar 16 15:37:27  [hits-semi:576] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9958, VLSoutKeyStruct 1391C0 )
+Mar 16 15:37:27  [hits-semi:576] SentinelLM: VLSeventHandler entered.
+Mar 16 15:37:27  [hits-semi:576] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B97A0, VLSoutKeyStruct 13B694 )
+Mar 16 15:37:27  [hits-semi:576] SentinelLM: VLSeventHandler entered.
+Mar 16 15:37:27  [hits-semi:576] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B97A0, VLSoutKeyStruct 13B694 )
+Mar 16 15:40:14  [hits-semi:436] SentinelLM: VLSeventHandler entered.
+Mar 16 15:40:14  [hits-semi:436] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9918, VLSoutKeyStruct 1391C0 )
+Mar 16 15:40:14  [hits-semi:436] SentinelLM: VLSeventHandler entered.
+Mar 16 15:40:14  [hits-semi:436] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9918, VLSoutKeyStruct 1391C0 )
+Mar 16 15:40:14  [hits-semi:436] SentinelLM: VLSeventHandler entered.
+Mar 16 15:40:14  [hits-semi:436] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9748, VLSoutKeyStruct 13B694 )
+Mar 16 15:40:14  [hits-semi:436] SentinelLM: VLSeventHandler entered.
+Mar 16 15:40:14  [hits-semi:436] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9748, VLSoutKeyStruct 13B694 )
+Mar 16 16:05:31  [hits-semi:512] SentinelLM: VLSeventHandler entered.
+Mar 16 16:05:31  [hits-semi:512] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9910, VLSoutKeyStruct 1391C0 )
+Mar 16 16:05:31  [hits-semi:512] SentinelLM: VLSeventHandler entered.
+Mar 16 16:05:31  [hits-semi:512] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9910, VLSoutKeyStruct 1391C0 )
+Mar 16 16:05:31  [hits-semi:512] SentinelLM: VLSeventHandler entered.
+Mar 16 16:05:31  [hits-semi:512] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9748, VLSoutKeyStruct 13B694 )
+Mar 16 16:05:31  [hits-semi:512] SentinelLM: VLSeventHandler entered.
+Mar 16 16:05:31  [hits-semi:512] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9748, VLSoutKeyStruct 13B694 )
+Mar 16 16:06:31  [hits-semi:4924] SentinelLM: VLSeventHandler entered.
+Mar 16 16:06:31  [hits-semi:4924] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9900, VLSoutKeyStruct 1391C0 )
+Mar 16 16:06:31  [hits-semi:4924] SentinelLM: VLSeventHandler entered.
+Mar 16 16:06:31  [hits-semi:4924] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9900, VLSoutKeyStruct 1391C0 )
+Mar 16 16:06:31  [hits-semi:4924] SentinelLM: VLSeventHandler entered.
+Mar 16 16:06:31  [hits-semi:4924] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9738, VLSoutKeyStruct 13B694 )
+Mar 16 16:06:31  [hits-semi:4924] SentinelLM: VLSeventHandler entered.
+Mar 16 16:06:31  [hits-semi:4924] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9738, VLSoutKeyStruct 13B694 )
+Mar 16 16:13:16  [hits-semi:1436] SentinelLM: VLSeventHandler entered.
+Mar 16 16:13:16  [hits-semi:1436] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98E8, VLSoutKeyStruct 1391C0 )
+Mar 16 16:13:16  [hits-semi:1436] SentinelLM: VLSeventHandler entered.
+Mar 16 16:13:16  [hits-semi:1436] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98E8, VLSoutKeyStruct 1391C0 )
+Mar 16 16:13:16  [hits-semi:1436] SentinelLM: VLSeventHandler entered.
+Mar 16 16:13:17  [hits-semi:1436] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9720, VLSoutKeyStruct 13B694 )
+Mar 16 16:13:17  [hits-semi:1436] SentinelLM: VLSeventHandler entered.
+Mar 16 16:13:17  [hits-semi:1436] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9720, VLSoutKeyStruct 13B694 )
+Mar 16 16:15:00  [hits-semi:5976] SentinelLM: VLSeventHandler entered.
+Mar 16 16:15:00  [hits-semi:5976] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9958, VLSoutKeyStruct 1391C0 )
+Mar 16 16:15:00  [hits-semi:5976] SentinelLM: VLSeventHandler entered.
+Mar 16 16:15:00  [hits-semi:5976] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9958, VLSoutKeyStruct 1391C0 )
+Mar 16 16:15:00  [hits-semi:5976] SentinelLM: VLSeventHandler entered.
+Mar 16 16:15:00  [hits-semi:5976] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B97A0, VLSoutKeyStruct 13B694 )
+Mar 16 16:15:00  [hits-semi:5976] SentinelLM: VLSeventHandler entered.
+Mar 16 16:15:00  [hits-semi:5976] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B97A0, VLSoutKeyStruct 13B694 )
+Mar 16 16:19:30  [hits-semi:2828] SentinelLM: VLSeventHandler entered.
+Mar 16 16:19:30  [hits-semi:2828] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98E8, VLSoutKeyStruct 1391C0 )
+Mar 16 16:19:30  [hits-semi:2828] SentinelLM: VLSeventHandler entered.
+Mar 16 16:19:30  [hits-semi:2828] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98E8, VLSoutKeyStruct 1391C0 )
+Mar 16 16:19:30  [hits-semi:2828] SentinelLM: VLSeventHandler entered.
+Mar 16 16:19:30  [hits-semi:2828] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9720, VLSoutKeyStruct 13B694 )
+Mar 16 16:19:30  [hits-semi:2828] SentinelLM: VLSeventHandler entered.
+Mar 16 16:19:30  [hits-semi:2828] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9720, VLSoutKeyStruct 13B694 )
+Mar 16 16:35:22  [hits-semi:2616] SentinelLM: VLSeventHandler entered.
+Mar 16 16:35:22  [hits-semi:2616] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 16:35:22  [hits-semi:2616] SentinelLM: VLSeventHandler entered.
+Mar 16 16:35:22  [hits-semi:2616] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 16:35:22  [hits-semi:2616] SentinelLM: VLSeventHandler entered.
+Mar 16 16:35:22  [hits-semi:2616] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 16:35:22  [hits-semi:2616] SentinelLM: VLSeventHandler entered.
+Mar 16 16:35:22  [hits-semi:2616] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:23:22  [hits-semi:6132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:23:22  [hits-semi:6132] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:23:22  [hits-semi:6132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:23:22  [hits-semi:6132] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:23:22  [hits-semi:6132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:23:22  [hits-semi:6132] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:23:22  [hits-semi:6132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:23:22  [hits-semi:6132] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:24:56  [hits-semi:4316] SentinelLM: VLSeventHandler entered.
+Mar 16 17:24:56  [hits-semi:4316] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:24:56  [hits-semi:4316] SentinelLM: VLSeventHandler entered.
+Mar 16 17:24:56  [hits-semi:4316] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:24:56  [hits-semi:4316] SentinelLM: VLSeventHandler entered.
+Mar 16 17:24:56  [hits-semi:4316] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:24:56  [hits-semi:4316] SentinelLM: VLSeventHandler entered.
+Mar 16 17:24:56  [hits-semi:4316] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:28:13  [hits-semi:5556] SentinelLM: VLSeventHandler entered.
+Mar 16 17:28:13  [hits-semi:5556] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:28:13  [hits-semi:5556] SentinelLM: VLSeventHandler entered.
+Mar 16 17:28:13  [hits-semi:5556] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:28:13  [hits-semi:5556] SentinelLM: VLSeventHandler entered.
+Mar 16 17:28:13  [hits-semi:5556] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:28:13  [hits-semi:5556] SentinelLM: VLSeventHandler entered.
+Mar 16 17:28:13  [hits-semi:5556] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:31:07  [hits-semi:5308] SentinelLM: VLSeventHandler entered.
+Mar 16 17:31:07  [hits-semi:5308] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98C8, VLSoutKeyStruct 1391C0 )
+Mar 16 17:31:07  [hits-semi:5308] SentinelLM: VLSeventHandler entered.
+Mar 16 17:31:07  [hits-semi:5308] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98C8, VLSoutKeyStruct 1391C0 )
+Mar 16 17:31:07  [hits-semi:5308] SentinelLM: VLSeventHandler entered.
+Mar 16 17:31:07  [hits-semi:5308] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9700, VLSoutKeyStruct 13B694 )
+Mar 16 17:31:07  [hits-semi:5308] SentinelLM: VLSeventHandler entered.
+Mar 16 17:31:07  [hits-semi:5308] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9700, VLSoutKeyStruct 13B694 )
+Mar 16 17:34:54  [hits-semi:132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:34:54  [hits-semi:132] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:34:54  [hits-semi:132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:34:54  [hits-semi:132] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9908, VLSoutKeyStruct 1391C0 )
+Mar 16 17:34:54  [hits-semi:132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:34:54  [hits-semi:132] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:34:54  [hits-semi:132] SentinelLM: VLSeventHandler entered.
+Mar 16 17:34:54  [hits-semi:132] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9740, VLSoutKeyStruct 13B694 )
+Mar 16 17:36:10  [hits-semi:4908] SentinelLM: VLSeventHandler entered.
+Mar 16 17:36:10  [hits-semi:4908] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:36:11  [hits-semi:4908] SentinelLM: VLSeventHandler entered.
+Mar 16 17:36:11  [hits-semi:4908] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:36:11  [hits-semi:4908] SentinelLM: VLSeventHandler entered.
+Mar 16 17:36:11  [hits-semi:4908] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:36:11  [hits-semi:4908] SentinelLM: VLSeventHandler entered.
+Mar 16 17:36:11  [hits-semi:4908] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:38:47  [hits-semi:2004] SentinelLM: VLSeventHandler entered.
+Mar 16 17:38:47  [hits-semi:2004] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:38:47  [hits-semi:2004] SentinelLM: VLSeventHandler entered.
+Mar 16 17:38:47  [hits-semi:2004] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98C0, VLSoutKeyStruct 1391C0 )
+Mar 16 17:38:47  [hits-semi:2004] SentinelLM: VLSeventHandler entered.
+Mar 16 17:38:47  [hits-semi:2004] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 16 17:38:47  [hits-semi:2004] SentinelLM: VLSeventHandler entered.
+Mar 16 17:38:47  [hits-semi:2004] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 13B694 )
+Mar 17 10:33:17  [hits-semi:5696] SentinelLM: VLSeventHandler entered.
+Mar 17 10:33:17  [hits-semi:5696] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 10:33:17  [hits-semi:5696] SentinelLM: VLSeventHandler entered.
+Mar 17 10:33:17  [hits-semi:5696] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 10:33:17  [hits-semi:5696] SentinelLM: VLSeventHandler entered.
+Mar 17 10:33:17  [hits-semi:5696] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 10:33:17  [hits-semi:5696] SentinelLM: VLSeventHandler entered.
+Mar 17 10:33:17  [hits-semi:5696] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 10:34:23  [hits-semi:3616] SentinelLM: VLSeventHandler entered.
+Mar 17 10:34:23  [hits-semi:3616] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:34:23  [hits-semi:3616] SentinelLM: VLSeventHandler entered.
+Mar 17 10:34:23  [hits-semi:3616] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:34:23  [hits-semi:3616] SentinelLM: VLSeventHandler entered.
+Mar 17 10:34:23  [hits-semi:3616] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 10:34:23  [hits-semi:3616] SentinelLM: VLSeventHandler entered.
+Mar 17 10:34:23  [hits-semi:3616] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 10:37:14  [hits-semi:4260] SentinelLM: VLSeventHandler entered.
+Mar 17 10:37:14  [hits-semi:4260] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 10:37:14  [hits-semi:4260] SentinelLM: VLSeventHandler entered.
+Mar 17 10:37:14  [hits-semi:4260] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 10:37:14  [hits-semi:4260] SentinelLM: VLSeventHandler entered.
+Mar 17 10:37:14  [hits-semi:4260] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 10:37:14  [hits-semi:4260] SentinelLM: VLSeventHandler entered.
+Mar 17 10:37:14  [hits-semi:4260] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 10:42:29  [hits-semi:3984] SentinelLM: VLSeventHandler entered.
+Mar 17 10:42:29  [hits-semi:3984] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 10:42:29  [hits-semi:3984] SentinelLM: VLSeventHandler entered.
+Mar 17 10:42:29  [hits-semi:3984] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 10:42:29  [hits-semi:3984] SentinelLM: VLSeventHandler entered.
+Mar 17 10:42:29  [hits-semi:3984] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 10:42:29  [hits-semi:3984] SentinelLM: VLSeventHandler entered.
+Mar 17 10:42:29  [hits-semi:3984] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 10:43:13  [hits-semi:5244] SentinelLM: VLSeventHandler entered.
+Mar 17 10:43:13  [hits-semi:5244] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 10:43:13  [hits-semi:5244] SentinelLM: VLSeventHandler entered.
+Mar 17 10:43:13  [hits-semi:5244] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 10:43:13  [hits-semi:5244] SentinelLM: VLSeventHandler entered.
+Mar 17 10:43:13  [hits-semi:5244] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 10:43:13  [hits-semi:5244] SentinelLM: VLSeventHandler entered.
+Mar 17 10:43:13  [hits-semi:5244] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 10:44:53  [hits-semi:796] SentinelLM: VLSeventHandler entered.
+Mar 17 10:44:53  [hits-semi:796] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 10:44:53  [hits-semi:796] SentinelLM: VLSeventHandler entered.
+Mar 17 10:44:53  [hits-semi:796] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 10:44:53  [hits-semi:796] SentinelLM: VLSeventHandler entered.
+Mar 17 10:44:53  [hits-semi:796] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 10:44:53  [hits-semi:796] SentinelLM: VLSeventHandler entered.
+Mar 17 10:44:53  [hits-semi:796] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 10:51:00  [hits-semi:5828] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:00  [hits-semi:5828] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9850, VLSoutKeyStruct 1391C0 )
+Mar 17 10:51:00  [hits-semi:5828] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:00  [hits-semi:5828] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9850, VLSoutKeyStruct 1391C0 )
+Mar 17 10:51:00  [hits-semi:5828] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:00  [hits-semi:5828] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9688, VLSoutKeyStruct 13B694 )
+Mar 17 10:51:00  [hits-semi:5828] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:00  [hits-semi:5828] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9688, VLSoutKeyStruct 13B694 )
+Mar 17 10:51:33  [hits-semi:5748] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:33  [hits-semi:5748] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:51:33  [hits-semi:5748] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:33  [hits-semi:5748] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:51:33  [hits-semi:5748] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:33  [hits-semi:5748] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 10:51:33  [hits-semi:5748] SentinelLM: VLSeventHandler entered.
+Mar 17 10:51:33  [hits-semi:5748] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 10:59:08  [hits-semi:600] SentinelLM: VLSeventHandler entered.
+Mar 17 10:59:08  [hits-semi:600] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:59:08  [hits-semi:600] SentinelLM: VLSeventHandler entered.
+Mar 17 10:59:08  [hits-semi:600] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 10:59:08  [hits-semi:600] SentinelLM: VLSeventHandler entered.
+Mar 17 10:59:08  [hits-semi:600] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 10:59:08  [hits-semi:600] SentinelLM: VLSeventHandler entered.
+Mar 17 10:59:08  [hits-semi:600] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 11:00:21  [hits-semi:5112] SentinelLM: VLSeventHandler entered.
+Mar 17 11:00:21  [hits-semi:5112] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 11:00:21  [hits-semi:5112] SentinelLM: VLSeventHandler entered.
+Mar 17 11:00:21  [hits-semi:5112] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 11:00:21  [hits-semi:5112] SentinelLM: VLSeventHandler entered.
+Mar 17 11:00:21  [hits-semi:5112] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 11:00:21  [hits-semi:5112] SentinelLM: VLSeventHandler entered.
+Mar 17 11:00:21  [hits-semi:5112] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 11:54:32  [hits-semi:5496] SentinelLM: VLSeventHandler entered.
+Mar 17 11:54:32  [hits-semi:5496] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 11:54:32  [hits-semi:5496] SentinelLM: VLSeventHandler entered.
+Mar 17 11:54:32  [hits-semi:5496] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 11:54:32  [hits-semi:5496] SentinelLM: VLSeventHandler entered.
+Mar 17 11:54:32  [hits-semi:5496] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 11:54:32  [hits-semi:5496] SentinelLM: VLSeventHandler entered.
+Mar 17 11:54:32  [hits-semi:5496] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 12:26:28  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 12:26:28  [hits-semi:2536] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98A8, VLSoutKeyStruct 1391C0 )
+Mar 17 12:26:28  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 12:26:28  [hits-semi:2536] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98A8, VLSoutKeyStruct 1391C0 )
+Mar 17 12:26:28  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 12:26:28  [hits-semi:2536] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D8, VLSoutKeyStruct 13B694 )
+Mar 17 12:26:28  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 12:26:28  [hits-semi:2536] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D8, VLSoutKeyStruct 13B694 )
+Mar 17 12:43:35  [hits-semi:836] SentinelLM: VLSeventHandler entered.
+Mar 17 12:43:35  [hits-semi:836] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98A8, VLSoutKeyStruct 1391C0 )
+Mar 17 12:43:35  [hits-semi:836] SentinelLM: VLSeventHandler entered.
+Mar 17 12:43:35  [hits-semi:836] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98A8, VLSoutKeyStruct 1391C0 )
+Mar 17 12:43:35  [hits-semi:836] SentinelLM: VLSeventHandler entered.
+Mar 17 12:43:35  [hits-semi:836] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D8, VLSoutKeyStruct 13B694 )
+Mar 17 12:43:35  [hits-semi:836] SentinelLM: VLSeventHandler entered.
+Mar 17 12:43:35  [hits-semi:836] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D8, VLSoutKeyStruct 13B694 )
+Mar 17 12:48:20  [hits-semi:4804] SentinelLM: VLSeventHandler entered.
+Mar 17 12:48:20  [hits-semi:4804] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 12:48:20  [hits-semi:4804] SentinelLM: VLSeventHandler entered.
+Mar 17 12:48:20  [hits-semi:4804] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 12:48:20  [hits-semi:4804] SentinelLM: VLSeventHandler entered.
+Mar 17 12:48:20  [hits-semi:4804] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 12:48:20  [hits-semi:4804] SentinelLM: VLSeventHandler entered.
+Mar 17 12:48:20  [hits-semi:4804] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 12:50:40  [hits-semi:3768] SentinelLM: VLSeventHandler entered.
+Mar 17 12:50:40  [hits-semi:3768] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 12:50:40  [hits-semi:3768] SentinelLM: VLSeventHandler entered.
+Mar 17 12:50:40  [hits-semi:3768] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 12:50:40  [hits-semi:3768] SentinelLM: VLSeventHandler entered.
+Mar 17 12:50:40  [hits-semi:3768] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 12:50:40  [hits-semi:3768] SentinelLM: VLSeventHandler entered.
+Mar 17 12:50:40  [hits-semi:3768] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 12:58:18  [hits-semi:4708] SentinelLM: VLSeventHandler entered.
+Mar 17 12:58:18  [hits-semi:4708] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9850, VLSoutKeyStruct 1391C0 )
+Mar 17 12:58:18  [hits-semi:4708] SentinelLM: VLSeventHandler entered.
+Mar 17 12:58:18  [hits-semi:4708] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9850, VLSoutKeyStruct 1391C0 )
+Mar 17 12:58:18  [hits-semi:4708] SentinelLM: VLSeventHandler entered.
+Mar 17 12:58:18  [hits-semi:4708] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9688, VLSoutKeyStruct 13B694 )
+Mar 17 12:58:18  [hits-semi:4708] SentinelLM: VLSeventHandler entered.
+Mar 17 12:58:18  [hits-semi:4708] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9688, VLSoutKeyStruct 13B694 )
+Mar 17 13:06:46  [hits-semi:5384] SentinelLM: VLSeventHandler entered.
+Mar 17 13:06:46  [hits-semi:5384] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 13:06:46  [hits-semi:5384] SentinelLM: VLSeventHandler entered.
+Mar 17 13:06:46  [hits-semi:5384] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 13:06:46  [hits-semi:5384] SentinelLM: VLSeventHandler entered.
+Mar 17 13:06:46  [hits-semi:5384] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 13:06:46  [hits-semi:5384] SentinelLM: VLSeventHandler entered.
+Mar 17 13:06:46  [hits-semi:5384] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 15:29:20  [hits-semi:4740] SentinelLM: VLSeventHandler entered.
+Mar 17 15:29:20  [hits-semi:4740] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 15:29:20  [hits-semi:4740] SentinelLM: VLSeventHandler entered.
+Mar 17 15:29:20  [hits-semi:4740] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 15:29:20  [hits-semi:4740] SentinelLM: VLSeventHandler entered.
+Mar 17 15:29:20  [hits-semi:4740] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 15:29:20  [hits-semi:4740] SentinelLM: VLSeventHandler entered.
+Mar 17 15:29:20  [hits-semi:4740] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 15:32:26  [hits-semi:484] SentinelLM: VLSeventHandler entered.
+Mar 17 15:32:26  [hits-semi:484] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 15:32:26  [hits-semi:484] SentinelLM: VLSeventHandler entered.
+Mar 17 15:32:26  [hits-semi:484] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 15:32:26  [hits-semi:484] SentinelLM: VLSeventHandler entered.
+Mar 17 15:32:26  [hits-semi:484] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:32:26  [hits-semi:484] SentinelLM: VLSeventHandler entered.
+Mar 17 15:32:26  [hits-semi:484] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:33:44  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 15:33:44  [hits-semi:2536] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 15:33:44  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 15:33:44  [hits-semi:2536] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 15:33:44  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 15:33:44  [hits-semi:2536] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 15:33:44  [hits-semi:2536] SentinelLM: VLSeventHandler entered.
+Mar 17 15:33:44  [hits-semi:2536] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 15:35:06  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 17 15:35:06  [hits-semi:2568] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 15:35:06  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 17 15:35:06  [hits-semi:2568] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 15:35:06  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 17 15:35:06  [hits-semi:2568] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:35:06  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 17 15:35:06  [hits-semi:2568] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:39:13  [hits-semi:5336] SentinelLM: VLSeventHandler entered.
+Mar 17 15:39:13  [hits-semi:5336] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 15:39:13  [hits-semi:5336] SentinelLM: VLSeventHandler entered.
+Mar 17 15:39:13  [hits-semi:5336] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 15:39:13  [hits-semi:5336] SentinelLM: VLSeventHandler entered.
+Mar 17 15:39:13  [hits-semi:5336] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:39:13  [hits-semi:5336] SentinelLM: VLSeventHandler entered.
+Mar 17 15:39:13  [hits-semi:5336] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 15:47:34  [hits-semi:756] SentinelLM: VLSeventHandler entered.
+Mar 17 15:47:34  [hits-semi:756] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 15:47:34  [hits-semi:756] SentinelLM: VLSeventHandler entered.
+Mar 17 15:47:34  [hits-semi:756] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 15:47:34  [hits-semi:756] SentinelLM: VLSeventHandler entered.
+Mar 17 15:47:34  [hits-semi:756] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 15:47:34  [hits-semi:756] SentinelLM: VLSeventHandler entered.
+Mar 17 15:47:34  [hits-semi:756] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 15:48:38  [hits-semi:5996] SentinelLM: VLSeventHandler entered.
+Mar 17 15:48:38  [hits-semi:5996] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 15:48:38  [hits-semi:5996] SentinelLM: VLSeventHandler entered.
+Mar 17 15:48:38  [hits-semi:5996] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9870, VLSoutKeyStruct 1391C0 )
+Mar 17 15:48:38  [hits-semi:5996] SentinelLM: VLSeventHandler entered.
+Mar 17 15:48:38  [hits-semi:5996] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 15:48:38  [hits-semi:5996] SentinelLM: VLSeventHandler entered.
+Mar 17 15:48:38  [hits-semi:5996] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96A8, VLSoutKeyStruct 13B694 )
+Mar 17 15:49:22  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 15:49:22  [hits-semi:808] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 15:49:22  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 15:49:22  [hits-semi:808] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 15:49:22  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 15:49:22  [hits-semi:808] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 15:49:22  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 15:49:22  [hits-semi:808] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 15:57:29  [hits-semi:928] SentinelLM: VLSeventHandler entered.
+Mar 17 15:57:29  [hits-semi:928] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98B8, VLSoutKeyStruct 1391C0 )
+Mar 17 15:57:29  [hits-semi:928] SentinelLM: VLSeventHandler entered.
+Mar 17 15:57:29  [hits-semi:928] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98B8, VLSoutKeyStruct 1391C0 )
+Mar 17 15:57:29  [hits-semi:928] SentinelLM: VLSeventHandler entered.
+Mar 17 15:57:29  [hits-semi:928] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96F0, VLSoutKeyStruct 13B694 )
+Mar 17 15:57:29  [hits-semi:928] SentinelLM: VLSeventHandler entered.
+Mar 17 15:57:29  [hits-semi:928] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96F0, VLSoutKeyStruct 13B694 )
+Mar 17 16:00:40  [hits-semi:4464] SentinelLM: VLSeventHandler entered.
+Mar 17 16:00:41  [hits-semi:4464] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:00:41  [hits-semi:4464] SentinelLM: VLSeventHandler entered.
+Mar 17 16:00:41  [hits-semi:4464] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98B0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:00:41  [hits-semi:4464] SentinelLM: VLSeventHandler entered.
+Mar 17 16:00:41  [hits-semi:4464] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 16:00:41  [hits-semi:4464] SentinelLM: VLSeventHandler entered.
+Mar 17 16:00:41  [hits-semi:4464] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96E0, VLSoutKeyStruct 13B694 )
+Mar 17 16:05:41  [hits-semi:5588] SentinelLM: VLSeventHandler entered.
+Mar 17 16:05:41  [hits-semi:5588] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 16:05:41  [hits-semi:5588] SentinelLM: VLSeventHandler entered.
+Mar 17 16:05:41  [hits-semi:5588] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9848, VLSoutKeyStruct 1391C0 )
+Mar 17 16:05:41  [hits-semi:5588] SentinelLM: VLSeventHandler entered.
+Mar 17 16:05:41  [hits-semi:5588] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 16:05:41  [hits-semi:5588] SentinelLM: VLSeventHandler entered.
+Mar 17 16:05:41  [hits-semi:5588] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9680, VLSoutKeyStruct 13B694 )
+Mar 17 16:20:24  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 16:20:24  [hits-semi:808] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 16:20:24  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 16:20:24  [hits-semi:808] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9898, VLSoutKeyStruct 1391C0 )
+Mar 17 16:20:24  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 16:20:24  [hits-semi:808] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 16:20:24  [hits-semi:808] SentinelLM: VLSeventHandler entered.
+Mar 17 16:20:24  [hits-semi:808] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 16:21:07  [hits-semi:5692] SentinelLM: VLSeventHandler entered.
+Mar 17 16:21:07  [hits-semi:5692] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:21:07  [hits-semi:5692] SentinelLM: VLSeventHandler entered.
+Mar 17 16:21:07  [hits-semi:5692] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98A0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:21:07  [hits-semi:5692] SentinelLM: VLSeventHandler entered.
+Mar 17 16:21:07  [hits-semi:5692] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 16:21:07  [hits-semi:5692] SentinelLM: VLSeventHandler entered.
+Mar 17 16:21:07  [hits-semi:5692] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96D0, VLSoutKeyStruct 13B694 )
+Mar 17 16:23:13  [hits-semi:5812] SentinelLM: VLSeventHandler entered.
+Mar 17 16:23:13  [hits-semi:5812] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 16:23:13  [hits-semi:5812] SentinelLM: VLSeventHandler entered.
+Mar 17 16:23:13  [hits-semi:5812] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 16:23:13  [hits-semi:5812] SentinelLM: VLSeventHandler entered.
+Mar 17 16:23:13  [hits-semi:5812] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 16:23:13  [hits-semi:5812] SentinelLM: VLSeventHandler entered.
+Mar 17 16:23:13  [hits-semi:5812] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 16:27:06  [hits-semi:2704] SentinelLM: VLSeventHandler entered.
+Mar 17 16:27:06  [hits-semi:2704] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B98E0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:27:06  [hits-semi:2704] SentinelLM: VLSeventHandler entered.
+Mar 17 16:27:06  [hits-semi:2704] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B98E0, VLSoutKeyStruct 1391C0 )
+Mar 17 16:27:06  [hits-semi:2704] SentinelLM: VLSeventHandler entered.
+Mar 17 16:27:06  [hits-semi:2704] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B9728, VLSoutKeyStruct 13B694 )
+Mar 17 16:27:06  [hits-semi:2704] SentinelLM: VLSeventHandler entered.
+Mar 17 16:27:06  [hits-semi:2704] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B9728, VLSoutKeyStruct 13B694 )
+Mar 17 16:28:04  [hits-semi:832] SentinelLM: VLSeventHandler entered.
+Mar 17 16:28:04  [hits-semi:832] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 16:28:04  [hits-semi:832] SentinelLM: VLSeventHandler entered.
+Mar 17 16:28:04  [hits-semi:832] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B9890, VLSoutKeyStruct 1391C0 )
+Mar 17 16:28:04  [hits-semi:832] SentinelLM: VLSeventHandler entered.
+Mar 17 16:28:04  [hits-semi:832] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 17 16:28:04  [hits-semi:832] SentinelLM: VLSeventHandler entered.
+Mar 17 16:28:04  [hits-semi:832] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B96C8, VLSoutKeyStruct 13B694 )
+Mar 18 11:48:52  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 18 11:48:52  [hits-semi:2568] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8AF8, VLSoutKeyStruct 1391C0 )
+Mar 18 11:48:52  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 18 11:48:52  [hits-semi:2568] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8AF8, VLSoutKeyStruct 1391C0 )
+Mar 18 11:48:52  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 18 11:48:52  [hits-semi:2568] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B8A48, VLSoutKeyStruct 13B694 )
+Mar 18 11:48:52  [hits-semi:2568] SentinelLM: VLSeventHandler entered.
+Mar 18 11:48:52  [hits-semi:2568] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B8A48, VLSoutKeyStruct 13B694 )
+Mar 18 11:57:19  [hits-semi:2648] SentinelLM: VLSeventHandler entered.
+Mar 18 11:57:19  [hits-semi:2648] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8A50, VLSoutKeyStruct 1391C0 )
+Mar 18 11:57:19  [hits-semi:2648] SentinelLM: VLSeventHandler entered.
+Mar 18 11:57:19  [hits-semi:2648] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8A50, VLSoutKeyStruct 1391C0 )
+Mar 18 11:57:19  [hits-semi:2648] SentinelLM: VLSeventHandler entered.
+Mar 18 11:57:19  [hits-semi:2648] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B8990, VLSoutKeyStruct 13B694 )
+Mar 18 11:57:19  [hits-semi:2648] SentinelLM: VLSeventHandler entered.
+Mar 18 11:57:19  [hits-semi:2648] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B8990, VLSoutKeyStruct 13B694 )
+Mar 18 11:58:35  [hits-semi:4980] SentinelLM: VLSeventHandler entered.
+Mar 18 11:58:35  [hits-semi:4980] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 1391C0 )
+Mar 18 11:58:35  [hits-semi:4980] SentinelLM: VLSeventHandler entered.
+Mar 18 11:58:35  [hits-semi:4980] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 1391C0 )
+Mar 18 11:58:35  [hits-semi:4980] SentinelLM: VLSeventHandler entered.
+Mar 18 11:58:35  [hits-semi:4980] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B8A90, VLSoutKeyStruct 13B694 )
+Mar 18 11:58:35  [hits-semi:4980] SentinelLM: VLSeventHandler entered.
+Mar 18 11:58:35  [hits-semi:4980] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B8A90, VLSoutKeyStruct 13B694 )
+Mar 18 13:46:25  [hits-semi:5120] SentinelLM: VLSeventHandler entered.
+Mar 18 13:46:25  [hits-semi:5120] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 13:46:25  [hits-semi:5120] SentinelLM: VLSeventHandler entered.
+Mar 18 13:46:25  [hits-semi:5120] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 13:46:25  [hits-semi:5120] SentinelLM: VLSeventHandler entered.
+Mar 18 13:46:25  [hits-semi:5120] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 13:46:25  [hits-semi:5120] SentinelLM: VLSeventHandler entered.
+Mar 18 13:46:25  [hits-semi:5120] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 14:10:40  [hits-semi:684] SentinelLM: VLSeventHandler entered.
+Mar 18 14:10:40  [hits-semi:684] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 14:10:40  [hits-semi:684] SentinelLM: VLSeventHandler entered.
+Mar 18 14:10:40  [hits-semi:684] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 14:10:40  [hits-semi:684] SentinelLM: VLSeventHandler entered.
+Mar 18 14:10:40  [hits-semi:684] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 14:10:40  [hits-semi:684] SentinelLM: VLSeventHandler entered.
+Mar 18 14:10:40  [hits-semi:684] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 14:12:22  [hits-semi:2708] SentinelLM: VLSeventHandler entered.
+Mar 18 14:12:22  [hits-semi:2708] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 1391C0 )
+Mar 18 14:12:22  [hits-semi:2708] SentinelLM: VLSeventHandler entered.
+Mar 18 14:12:22  [hits-semi:2708] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B96F8, VLSoutKeyStruct 1391C0 )
+Mar 18 14:12:22  [hits-semi:2708] SentinelLM: VLSeventHandler entered.
+Mar 18 14:12:22  [hits-semi:2708] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B8A90, VLSoutKeyStruct 13B694 )
+Mar 18 14:12:22  [hits-semi:2708] SentinelLM: VLSeventHandler entered.
+Mar 18 14:12:22  [hits-semi:2708] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B8A90, VLSoutKeyStruct 13B694 )
+Mar 18 14:15:11  [hits-semi:2292] SentinelLM: VLSeventHandler entered.
+Mar 18 14:15:11  [hits-semi:2292] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 14:15:11  [hits-semi:2292] SentinelLM: VLSeventHandler entered.
+Mar 18 14:15:11  [hits-semi:2292] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8A70, VLSoutKeyStruct 1391C0 )
+Mar 18 14:15:11  [hits-semi:2292] SentinelLM: VLSeventHandler entered.
+Mar 18 14:15:11  [hits-semi:2292] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 14:15:11  [hits-semi:2292] SentinelLM: VLSeventHandler entered.
+Mar 18 14:15:11  [hits-semi:2292] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B89B0, VLSoutKeyStruct 13B694 )
+Mar 18 14:17:30  [hits-semi:5744] SentinelLM: VLSeventHandler entered.
+Mar 18 14:17:30  [hits-semi:5744] VLSeventHandler( eventName 0, service_num 0, key_ptr 60B8AD8, VLSoutKeyStruct 1391C0 )
+Mar 18 14:17:30  [hits-semi:5744] SentinelLM: VLSeventHandler entered.
+Mar 18 14:17:30  [hits-semi:5744] VLSeventHandler( eventName 1, service_num 0, key_ptr 60B8AD8, VLSoutKeyStruct 1391C0 )
+Mar 18 14:17:30  [hits-semi:5744] SentinelLM: VLSeventHandler entered.
+Mar 18 14:17:30  [hits-semi:5744] VLSeventHandler( eventName 2, service_num 0, key_ptr 60B8A18, VLSoutKeyStruct 13B694 )
+Mar 18 14:17:30  [hits-semi:5744] SentinelLM: VLSeventHandler entered.
+Mar 18 14:17:30  [hits-semi:5744] VLSeventHandler( eventName 3, service_num 0, key_ptr 60B8A18, VLSoutKeyStruct 13B694 )
